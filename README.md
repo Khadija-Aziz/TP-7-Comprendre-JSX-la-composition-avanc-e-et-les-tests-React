@@ -1,70 +1,17 @@
-# Getting Started with Create React App
+# Préparation de l'environnement de travail:
+## Création d'un nouveau projet React:
+<img width="888" height="1021" alt="image" src="https://github.com/user-attachments/assets/8eb8e57c-a316-4f84-95c4-f9569779cf6b" />
+<img width="887" height="1015" alt="image" src="https://github.com/user-attachments/assets/86eabe33-6010-4516-a8af-71b6c3013eb7" />
+<img width="887" height="446" alt="image" src="https://github.com/user-attachments/assets/13169384-7828-423d-b852-d347f05d3e12" />
+<img width="627" height="597" alt="image" src="https://github.com/user-attachments/assets/2bd28272-8ec8-4f53-9f8d-7ce643f63494" />
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-## Available Scripts
+## La structure du tp-react:
 
-In the project directory, you can run:
+<img width="660" height="930" alt="Capture d’écran 2026-03-23 141659" src="https://github.com/user-attachments/assets/3a98fc4b-4ef4-4ee1-9dc5-99d86378e6ad" />
 
-### `npm start`
+## Execution du programme:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+<img width="895" height="928" alt="Capture d’écran 2026-03-23 141235" src="https://github.com/user-attachments/assets/0b803f2d-c434-4f6e-8254-ad02c0ba7de1" />
+<img width="897" height="1019" alt="Capture d’écran 2026-03-23 141252" src="https://github.com/user-attachments/assets/8b358198-273b-4527-a4be-a94c09c60c2e" />
+<img width="893" height="1015" alt="Capture d’écran 2026-03-23 141511" src="https://github.com/user-attachments/assets/3e84a60e-a1d2-4bbd-8384-431b7290f339" />
